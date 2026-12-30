@@ -3,6 +3,17 @@
 An app store for old Android versions that can't access Play Store. The store is just 2MB.
 
 ----
+
+# Stars
+
+<a href="https://www.star-history.com/?repos=danzmakes%2Frevivalstore&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=danzmakes/revivalstore&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=danzmakes/revivalstore&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=danzmakes/revivalstore&type=date&legend=top-left" />
+ </picture>
+</a>
+
 # Contact
 Requests to publish your app on revivalstore can be done at *dev.iamdanz@gmail.com*
 You can also suggest features for the app.
